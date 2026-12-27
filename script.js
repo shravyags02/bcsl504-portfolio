@@ -126,7 +126,7 @@
     y += 5;
     doc.setFontSize(9);
     doc.text(
-      "Shivamogga, Karnataka, India  |  linkedin.com/in/shravya-g-s-60b26232a  |  [Add Email]",
+      "Shivamogga, Karnataka, India  |  [linkedin.com/in/shravya-g-s-60b26232a](https://linkedin.com/in/shravya-g-s-60b26232a)  |  shravyags0201@gmail.com",
       left,
       y
     );
@@ -152,7 +152,6 @@
     section("Certifications");
     addLine("Programming in Java — NPTEL (IIT Kharagpur), Apr 2026 | ID: NPTEL26CS36S865500214");
     addLine("Soft Skills Development — NPTEL (IIT Kharagpur), Apr 2026 | ID: NPTEL26HS54S668200275");
-    addLine("Database Management Systems (DBMS) — NPTEL (IIT Kharagpur), Jul 2026 | ID: NPTEL26CS117S468300217");
 
     section("Bio-data");
     addLine("Nationality: Indian  |  Languages: English, Kannada, Hindi  |  Location: Shivamogga, Karnataka");
