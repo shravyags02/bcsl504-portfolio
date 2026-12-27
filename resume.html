@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume — Shravya G S</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">SGS</a>
+      <button class="menu-btn mono" type="button">MENU</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="certifications.html">Certifications</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <div class="mono">Curriculum Vitae</div>
+      <h1>Resume</h1>
+      <p>Education, technical skills, and academic qualifications.</p>
+      <div class="actions">
+        <button type="button" id="downloadPdfBtn" class="btn btn-dark">Download Resume (A4 PDF)</button>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="section-grid">
+        <div class="mono">Education</div>
+        <div>
+          <div class="entry">
+            <div class="mono">Sep 2024 – Present</div>
+            <div>
+              <h3>PES Institute of Technology &amp; Management, Shivamogga</h3>
+              <p>Bachelor of Engineering (B.E.) — Computer Science &amp; Engineering</p>
+            </div>
+          </div>
+          <div class="entry">
+            <div class="mono">Jun 2011 – Mar 2022</div>
+            <div>
+              <h3>Jnanadeepa Senior Secondary School</h3>
+              <p>Secondary &amp; Senior Secondary Education</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-grid">
+        <div class="mono">Technical Skills</div>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <div class="mono">Programming Languages</div>
+            <ul>
+              <li>C</li>
+              <li>Java</li>
+              <li>Python</li>
+            </ul>
+          </div>
+          <div class="skill-box">
+            <div class="mono">Web Technologies</div>
+            <ul>
+              <li>HTML5 &amp; CSS3</li>
+              <li>JavaScript &amp; jQuery</li>
+              <li>PHP</li>
+            </ul>
+          </div>
+          <div class="skill-box">
+            <div class="mono">Core Concepts</div>
+            <ul>
+              <li>Data Structures</li>
+              <li>Database Management (DBMS)</li>
+              <li>Problem Solving</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-grid">
+        <div class="mono">Experience</div>
+        <p style="color: var(--muted);">Optional section — no formal employment entries listed yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <span class="mono" style="color:#fff;">Shravya G S &copy; 2026</span>
+      <div class="footer-links mono">
+        <a href="publications.html">Publications</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="#" id="backToTop">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

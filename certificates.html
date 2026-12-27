@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications — Shravya G S</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .cert-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .cert-filters,
+    .cert-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .filter-btn,
+    .mini-btn,
+    .copy-id-btn {
+      background: #ffffff;
+      color: #080808;
+      border: 1px solid #080808;
+      padding: 0.45rem 0.8rem;
+      font-size: 0.75rem;
+      cursor: pointer;
+    }
+
+    .filter-btn {
+      color: #666666;
+      border-color: #d9d9d9;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover,
+    .mini-btn:hover,
+    .copy-id-btn:hover {
+      background: #080808;
+      color: #ffffff;
+      border-color: #080808;
+    }
+
+    .cert-search {
+      border: 1px solid #d9d9d9;
+      padding: 0.45rem 0.75rem;
+      font-size: 0.875rem;
+      min-width: 210px;
+      background: #ffffff;
+      color: #080808;
+    }
+
+    .cert-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 0.75rem;
+    }
+
+    .cert-detail-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .acc-item.is-hidden {
+      display: none;
+    }
+
+    .acc-panel {
+      display: none;
+    }
+
+    .acc-item.open .acc-panel {
+      display: block;
+    }
+
+    .cert-empty {
+      display: none;
+      padding: 2rem 0;
+      color: #666666;
+      border-top: 1px solid #d9d9d9;
+    }
+
+    .cert-empty.show {
+      display: block;
+    }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">SGS</a>
+      <button class="menu-btn mono" type="button" aria-expanded="false">MENU</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="certificates.html" class="active">Certifications</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <div class="mono">Credentials</div>
+      <h1>Certifications &amp; Achievements</h1>
+      <p>Filter, search, expand, or copy credential IDs across your verified NPTEL credentials.</p>
+    </div>
+
+    <section class="section">
+      <div class="cert-toolbar">
+        <div class="cert-filters" role="group" aria-label="Filter certifications">
+          <button type="button" class="filter-btn mono active" data-filter="all">All</button>
+          <button type="button" class="filter-btn mono" data-filter="nptel">NPTEL</button>
+        </div>
+
+        <div class="cert-controls">
+          <label for="certSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Search certifications</label>
+          <input type="search" id="certSearch" class="cert-search" placeholder="Search title or ID...">
+          <button type="button" id="expandAllCerts" class="mini-btn mono">Expand All</button>
+          <button type="button" id="collapseAllCerts" class="mini-btn mono">Collapse All</button>
+        </div>
+      </div>
+
+      <div class="cert-meta-bar">
+        <span id="certCount" class="mono">Showing 2 credentials</span>
+        <span class="mono">Click any row to toggle</span>
+      </div>
+
+      <div id="certList">
+        <div class="acc-item" data-category="nptel">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span class="mono">APR 2026</span>
+            <span>Programming in Java — Indian Institute of Technology, Kharagpur (NPTEL)</span>
+            <span class="mono acc-sign">+</span>
+          </button>
+          <div class="acc-panel">
+            <div class="cert-detail-row">
+              <span>Credential ID: <strong class="cred-id">NPTEL26CS36S865500214</strong></span>
+              <button type="button" class="copy-id-btn mono">Copy ID</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item" data-category="nptel">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span class="mono">APR 2026</span>
+            <span>Soft Skills Development — Indian Institute of Technology, Kharagpur (NPTEL)</span>
+            <span class="mono acc-sign">+</span>
+          </button>
+          <div class="acc-panel">
+            <div class="cert-detail-row">
+              <span>Credential ID: <strong class="cred-id">NPTEL26HS54S668200275</strong></span>
+              <button type="button" class="copy-id-btn mono">Copy ID</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="certEmpty" class="cert-empty">No matching certifications found.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <span class="mono" style="color:#fff;">Shravya G S &copy; 2026</span>
+      <div class="footer-links mono">
+        <a href="publications.html">Publications</a>
+        <a href="contact.html">Contact</a>
+        <a href="#top" id="backToTop">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
